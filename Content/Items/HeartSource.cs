@@ -22,7 +22,7 @@ namespace CompTechMod.Content.Items
             Item.width = 42;
             Item.height = 42;
             Item.accessory = true;
-            Item.rare = -12;
+            Item.rare = ItemRarityID.Expert;
             Item.value = Item.sellPrice(platinum: 15);
         }
 

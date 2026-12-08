@@ -15,6 +15,3 @@
 
 [i:5337] W_elexis_W (Help with code)
 [i:5337] Gustavo (Lead Artist)
-
-[i:549] Development Status:
-[i:549] This mod is currently in Beta and will receive ongoing updates. Your support helps improve Blood River!
