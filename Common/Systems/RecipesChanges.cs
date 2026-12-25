@@ -64,7 +64,6 @@ namespace CompTechMod.Common.Systems
                     .Register();
             }
 
-            // --- Твои крафты ниже (оставлены как есть) ---
             Recipe.Create(ItemID.WoodenBoomerang)
                 .AddIngredient(ItemID.Wood, 25)
                 .AddIngredient(ItemID.Gel, 3)
@@ -258,6 +257,13 @@ namespace CompTechMod.Common.Systems
                 .AddIngredient(ItemID.JungleSpores, 10)
                 .AddIngredient(ItemID.Leather, 5)
                 .AddTile(TileID.Loom)
+                .Register();
+
+            Recipe.Create(ItemID.Muramasa)
+                .AddIngredient(ItemID.WaterCandle, 1)
+                .AddIngredient(ItemID.GoldenKey, 1)
+                .AddIngredient(ItemID.Bone, 50)
+                .AddTile(TileID.BoneWelder)
                 .Register();
         }
     }

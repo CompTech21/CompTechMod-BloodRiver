@@ -590,6 +590,33 @@ Items: {
 			[c/1BE9C0:- Developer Item -]
 			'''
 	}
+
+	FurryEmber: {
+		DisplayName: Furry Ember
+		Tooltip:
+			'''
+			Increases defense by 2
+			Grants immunity to Chilled and Frostburn
+			Increases health regeneration by 1 in Tundra
+			Summons falling snowballs when taking damage
+			'''
+	}
+
+	ImpsTruceCharm: {
+		DisplayName: Imp's Truce Charm
+		Tooltip:
+			'''
+			Grants immunity to the On Fire! debuff
+			Reduces lava damage by 40%
+			Grants the Inferno buff below 25% life
+			Fire Imps will not attack the wearer
+			'''
+	}
+
+	ImpsPaw: {
+		DisplayName: Imp's Paw
+		Tooltip: Still warm to the touch
+	}
 }
 
 Buffs: {
