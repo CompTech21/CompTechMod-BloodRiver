@@ -617,6 +617,18 @@ Items: {
 		DisplayName: Imp's Paw
 		Tooltip: Still warm to the touch
 	}
+
+	SoulOfDespair: {
+		DisplayName: Soul Of Despair
+		Tooltip:
+			'''
+			Increases damage by 35% and movement speed by 20% while below 25% life
+			Increases critical strike chance by 15% while below 10% life
+			Killing an enemy restores 8 life
+
+			[c/FF3874:When hope fades, despair becomes a weapon]
+			'''
+	}
 }
 
 Buffs: {

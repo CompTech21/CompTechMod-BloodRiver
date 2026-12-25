@@ -14,7 +14,7 @@ namespace CompTechMod.Content.Items
         public override void SetDefaults()
         {
             Item.width = 22;
-            Item.height = 22;
+            Item.height = 29;
             Item.maxStack = 9999;
             Item.value = Item.sellPrice(copper: 25);
             Item.rare = ItemRarityID.Green;

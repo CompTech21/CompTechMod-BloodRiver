@@ -12,7 +12,7 @@ namespace CompTechMod.Common.GlobalNPCs
         {
             if (npc.type == NPCID.FireImp)
             {
-                npcLoot.Add(ItemDropRule.Common(ModContent.ItemType<ImpsPaw>(), 20));
+                npcLoot.Add(ItemDropRule.Common(ModContent.ItemType<ImpsPaw>(), 100 / 15));
             }
         }
     }
